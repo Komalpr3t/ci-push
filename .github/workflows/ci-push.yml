@@ -1,4 +1,4 @@
-name: ci-push-check
+name: ci-push-check2
 on:
     push:
         branches: [main]
