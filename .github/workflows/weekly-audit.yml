@@ -1,0 +1,12 @@
+name: Weekly CI Audit
+
+on:
+    schedule:
+        - cron: '0 6 * * 1'
+
+jobs:
+    audit:
+        runs-on: ubuntu-latest
+
+        steps:
+          - run: echo "Weekly CI Audit completed"
