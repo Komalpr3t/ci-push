@@ -1,13 +1,17 @@
-name: ci-push-check2
+
+name: CI Push Check
+
 on:
-    push:
-        branches: [main]
+  push:
+    branches: [main]
 
 jobs:
-    build:
-     runs-on: ubuntu-latest
-     steps:
-        - uses: actions/checkout@v4
-        - run: |
-             echo "Repository: ${{github.repository}}"
-             echo "Commit SHA: ${{github.sha}}"
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - run: |
+          echo "Repository: ${{ github.repository }}"
+          echo "Commit SHA: ${{ github.sha }}"
