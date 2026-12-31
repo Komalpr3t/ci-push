@@ -1,0 +1,11 @@
+name: Python Matrix
+on: [ push ]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: [ '3.10', '3.11' ]
+    steps:
+      - run: echo "Active Python version: ${{ matrix.python-version }}"
+
